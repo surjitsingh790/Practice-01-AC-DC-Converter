@@ -1,0 +1,7 @@
+Reference,Component,Value,Quantity
+D1-D4,Rectifier diode,1N4007,4
+C1,Filter capacitor,1000 uF,1
+R1,Bleeder resistor,10 kOhm,1
+R2,LED series resistor,2.2 kOhm,1
+D5,LED,,1
+J1-J2,Screw terminal,2-pin,2
